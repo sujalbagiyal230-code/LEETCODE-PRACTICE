@@ -6,6 +6,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
 | [0412-fizz-buzz](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0412-fizz-buzz/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1512-number-of-good-pairs/) | Easy |
@@ -25,6 +26,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0268-missing-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0283-move-zeroes/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
@@ -43,11 +45,13 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 | [1512-number-of-good-pairs](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1512-number-of-good-pairs/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0268-missing-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
 | Problem Name | Difficulty |
@@ -63,4 +67,12 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0125-valid-palindrome](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0283-move-zeroes/) | Easy |
+## Binary Search
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
+## Bit Manipulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0268-missing-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
 <!---LeetCode Topics End-->
