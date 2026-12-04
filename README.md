@@ -25,6 +25,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0015-3sum/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
 | [0268-missing-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0283-move-zeroes/) | Easy |
@@ -51,6 +52,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0015-3sum/) | Medium |
 | [0268-missing-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1365-how-many-numbers-are-smaller-than-the-current-number/) | Easy |
 ## Counting Sort
@@ -65,6 +67,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0015-3sum](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0015-3sum/) | Medium |
 | [0125-valid-palindrome](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0125-valid-palindrome/) | Easy |
 | [0283-move-zeroes](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0283-move-zeroes/) | Easy |
 ## Binary Search
