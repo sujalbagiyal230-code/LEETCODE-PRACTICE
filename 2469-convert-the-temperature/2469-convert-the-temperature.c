@@ -1,6 +1,7 @@
 
-#include <stdlib.h>
-
+/**
+ * Note: The returned array must be malloced.
+ */
 double* convertTemperature(double celsius, int* returnSize)
 {
     double* result = (double*)malloc(2 * sizeof(double));
