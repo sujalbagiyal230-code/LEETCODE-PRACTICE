@@ -27,6 +27,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0015-3sum](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0015-3sum/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0238-product-of-array-except-self](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0238-product-of-array-except-self/) | Medium |
 | [0268-missing-number](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0268-missing-number/) | Easy |
 | [0283-move-zeroes](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0283-move-zeroes/) | Easy |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
@@ -38,6 +39,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0238-product-of-array-except-self](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/0238-product-of-array-except-self/) | Medium |
 | [1480-running-sum-of-1d-array](https://github.com/sujalbagiyal230-code/LEETCODE-PRACTICE/tree/main/1480-running-sum-of-1d-array/) | Easy |
 ## Matrix
 | Problem Name | Difficulty |
